@@ -1,0 +1,8 @@
+node_modules/
+frontend/node_modules/
+.env
+storage/jobs/*.json
+storage/logs/*.log
+public/assets/
+public/index.html
+!public/router.php
